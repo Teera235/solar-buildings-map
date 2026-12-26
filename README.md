@@ -2,6 +2,10 @@
 
 A geospatial web application for analyzing rooftop solar photovoltaic potential on building footprints across Thailand using Google Open Buildings Dataset, physics-based solar modeling, and real-time weather forecasting.
 
+<img src="docs/images/bangkok_footprints.jpg" alt="About 10,000 real building footprints in one patch of Bangkok, with roofs over 2,000 square metres in orange" width="100%">
+
+<sub>Real footprints, one patch of Bangkok: 10,272 buildings, 114 with roofs over 2,000 m². Footprints from Overture Maps, which merges OpenStreetMap, Google Open Buildings and Microsoft ML Buildings.</sub>
+
 ## Overview
 
 This application provides accurate solar energy potential assessments for buildings in Thailand by combining:
@@ -1000,8 +1004,8 @@ https://fastapi.tiangolo.com/
 
 For technical issues, feature requests, or questions:
 
-- **GitHub Issues**: https://github.com/Teera235/toothless_solar/issues
-- **Repository**: https://github.com/Teera235/toothless_solar
+- **GitHub Issues**: https://github.com/Teera235/thailand-rooftop-solar/issues
+- **Repository**: https://github.com/Teera235/thailand-rooftop-solar
 
 ## Acknowledgments
 
